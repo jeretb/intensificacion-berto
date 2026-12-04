@@ -1,0 +1,16 @@
+Pedido a la IA: Hacer el TP de intensificación sobre Independiente con datos actualizados al 3/12/2026.
+Verificaciones de la IA: 7 Libertadores, 2 Intercontinentales y 2 Sudamericanas coinciden con https://www.clubaindependiente.com.ar/futbol/titulos
+Verificación personal del alumno (pendiente): abrir esa fuente y comprobar los tres datos.
+Cambios manuales (pendientes, registrar después de realizarlos):
+1. Cambiar el color del encabezado en estilos.css.
+2. Cambiar el subtítulo en index.html.
+3. Agregar una fila con un dato comprobado y su fuente.
+
+
+Pedido de revisión a la IA: mostrar exactamente ocho datos, citar cada uno, integrar las dos fotos adjuntas y usar una tipografía moderna.
+Cambios realizados por IA: tabla con gráfico integrado, fotos locales y Plus Jakarta Sans. No cuentan como cambios manuales del alumno.
+
+Pedido adicional: adaptar el bot original de Python a Independiente (texto, color y duración), con comentarios y subida opcional.
+
+Pedido: agregar actualidad, socios y rivalidades con tres errores intencionales para practicar la verificación.
+Pendiente del alumno: localizar los tres errores de las nuevas tarjetas, anotar valor anterior, valor correcto y fuente, corregirlos en HTML y quitar el aviso de borrador antes de publicar. No se registra ninguna verificación como realizada por el alumno.
