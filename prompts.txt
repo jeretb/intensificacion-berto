@@ -1,0 +1,19 @@
+lo que le pedi a la ia: hacer la pagina sobre independiente, con 8 o mas datos, que adjunte las imagenes que le pase
+
+
+primera revision a la ia: que cite las fuentes de dodne saco los datos, que cambie la tipografia, y que ponga los datos a modo de tabla
+
+
+primer dato: la cantidad de socios (original 175k, arreglo 165k)
+segundo dato: fecha de elecciones en el club (original 20/12, arreglo 13/12)
+tercer dato: resultado en el ultimo clasico contra racing (original 2-1, arreglo 1-1)
+
+encontre otros dos datos q no son erroneos pero estan desactualizados:
+arquero actual - rodrigo rey (arreglo: santiago mele)
+ultimo partido - victoria 2-1 vs arg jrs (arreglo: derrota 1-6 vs river plate)
+
+
+cambios video: - duracion (de 10seg a 15seg)
+               - color de fondo (pase a un rojo mas claro)
+               - texto y tamaño (el "Rey de copas" lo cambie por "Orgullo Nacional" y puse mas chica la fuente ya que se cortaba la letra)
+

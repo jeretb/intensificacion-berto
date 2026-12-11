@@ -1,5 +1,5 @@
 import os
-from moviepy import ColorClip, TextClip, CompositeVideoClip
+from moviepy import ColorClip, TextClip, CompositeVideoClip, ImageClip
 from pathlib import Path
 import sys
 
@@ -7,14 +7,14 @@ def generar_video():
     print("Generando video Short con moviepy...")
     
     # Cambio 1: duración del video en segundos.
-    duracion = 10
+    duracion = 15
     # Cambio 2: fondo rojo con formato vertical para Shorts.
-    fondo = ColorClip(size=(1080, 1920), color=(170, 0, 25), duration=duracion)
+    fondo = ColorClip(size=(1080, 1920), color=(200, 0, 0), duration=duracion)
     
     # Cambio 3: texto del club. MoviePy crea una capa de texto.
     txt_clip = TextClip(
-        text="INDEPENDIENTE\nRey de Copas", 
-        font_size=70, 
+        text="INDEPENDIENTE\nOrgullo Nacional", 
+        font_size=50, 
         color='white'
     )
     txt_clip = txt_clip.with_position('center').with_duration(duracion)
